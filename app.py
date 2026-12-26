@@ -38,7 +38,7 @@ with t3:
     if claim and ev: st.write(core.check_claim(claim,ev))
 with t4:
     if matter!="matter-a": st.info("No meeting for this client.")
-    elif not (core.M/"roles_tuned").exists(): st.error("Model missing: run python train.py roles")
+    elif not (core.M/"roles_tuned"/"model.safetensors").exists(): st.error("Model missing: run python train.py roles")
     else:
         df=pd.DataFrame(core.minutes()); st.dataframe(df)
         for role,g in df.groupby("role"):

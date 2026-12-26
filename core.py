@@ -69,7 +69,7 @@ class Search:
 
 def rerank(q,res,path=None):
     path=path or M/"reranker_A"
-    if not path.exists(): return res
+    if not (path/"model.safetensors").exists(): return res
     from sentence_transformers import CrossEncoder
     sc=CrossEncoder(str(path)).predict([(q,r["text"]) for r in res])
     return [r for _,r in sorted(zip(sc,res),key=lambda x:-x[0])]
