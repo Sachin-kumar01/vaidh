@@ -1,0 +1,16 @@
+numpy<2
+pandas
+torch
+sentence-transformers==3.0.1
+transformers==4.44.2
+accelerate
+datasets
+scikit-learn
+rank-bm25
+pymupdf
+pytesseract
+pillow
+streamlit
+psutil
+
+pyarrow==23.0.1

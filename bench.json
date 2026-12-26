@@ -1,0 +1,10 @@
+{
+ "before_no_cache": {
+  "sec": 826.0,
+  "rss_mb": 400
+ },
+ "after_cache": {
+  "sec": 8.0,
+  "rss_mb": 461
+ }
+}

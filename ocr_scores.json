@@ -1,0 +1,14 @@
+[
+ {
+  "doc": "controlled-ocr-en",
+  "method": "ocr",
+  "CER": 0.0,
+  "sec": 1.36
+ },
+ {
+  "doc": "controlled-ocr-hi",
+  "method": "ocr",
+  "CER": 0.013,
+  "sec": 0.84
+ }
+]
