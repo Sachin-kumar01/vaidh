@@ -89,5 +89,4 @@ LEGAL_INTERPRETATION       0.93      1.00      0.96        13
 - Meeting model: macro-F1 0.01 to 0.84; FACT and DOCUMENT_STATUS are weakest.
 - Five training questions were rewritten because the retrieved passages did not match them. Many pair labels were suggested by AI.
 - Not done: statute result to PDF page link in search.
-## AI assistance
-Code written with AI help (Claude).
+
